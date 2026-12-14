@@ -1,0 +1,438 @@
+[
+ {
+  "name": "AdBlock DNS",
+  "url": "https://adblock-24.onrender.com/dns-query",
+  "cat": "Media & File Tools",
+  "desc": "Ad-blocking DNS. Don't open it: paste the link in Chrome > Settings > Privacy and security > Security > Use secure DNS > With custom.",
+  "alts": []
+ },
+ {
+  "name": "Agent Live",
+  "url": "https://agentlive.vercel.app/",
+  "cat": "AI & Agents",
+  "desc": "Create custom AI personalities and chat with them in real time.",
+  "alts": []
+ },
+ {
+  "name": "Agentic AI Jarvis",
+  "url": "https://agentic-ai-jarvis.vercel.app/",
+  "cat": "AI & Agents",
+  "desc": "JARVIS Prime: agentic AI suite with DeepSeek, OpenAI and other models.",
+  "alts": []
+ },
+ {
+  "name": "AI Agents Universe",
+  "url": "https://aiagents.srijancurrentjob.workers.dev/",
+  "cat": "AI & Agents",
+  "desc": "AI swarm command center: give it a goal and it assigns agents, task trees and factories to build it.",
+  "alts": [
+   "https://aiagentsuniverse.onrender.com/",
+   "https://ai-agent24.vercel.app/",
+   "https://ai-agents-universe.vercel.app/"
+  ]
+ },
+ {
+  "name": "AI Pulse Lucknow",
+  "url": "https://ai-pulse-lucknow.vercel.app/",
+  "cat": "AI & Agents",
+  "desc": "Live AI news plus every open government tender in Lucknow (UP e-Tender and CPPP).",
+  "alts": []
+ },
+ {
+  "name": "App Store",
+  "url": "https://playstores-seven.vercel.app/",
+  "cat": "Shopping & Marketplaces",
+  "desc": "Deploy, discover and share web apps in one store.",
+  "alts": []
+ },
+ {
+  "name": "Aurelia Air",
+  "url": "https://asrservices7-hub.github.io/srijan_air/",
+  "cat": "Travel & Weather",
+  "desc": "Srijan Air: private jets, helicopters, hotels and concierge travel.",
+  "alts": [
+   "https://asrservices7-hub.github.io/srijan_air/aurelia-air.html#charter"
+  ]
+ },
+ {
+  "name": "AutoApply AI",
+  "url": "https://autoapply-ai-erzy.onrender.com/",
+  "cat": "Jobs & Careers",
+  "desc": "Dashboard to search jobs, manage resumes and auto-apply.",
+  "alts": []
+ },
+ {
+  "name": "Bharmaji Universe",
+  "url": "https://bharmajiuniverse.vercel.app/",
+  "cat": "Lifestyle & Fun",
+  "desc": "Cosmic Atlas: a knowledge base and \"GPS\" of planets and the multiverse.",
+  "alts": []
+ },
+ {
+  "name": "Birthday Celebration",
+  "url": "https://birthdaycelebrationapp.vercel.app/",
+  "cat": "Lifestyle & Fun",
+  "desc": "Birthday studio: themes, photos, music and an exportable video slideshow.",
+  "alts": []
+ },
+ {
+  "name": "Buy & Sell",
+  "url": "https://buynsell-two.vercel.app/",
+  "cat": "Shopping & Marketplaces",
+  "desc": "OmniExchange: buy and sell verified electronics with Stripe payments.",
+  "alts": [
+   "https://buynsellforu.netlify.app/"
+  ]
+ },
+ {
+  "name": "Court Cases Live",
+  "url": "https://courtcasesv2.netlify.app/",
+  "cat": "Legal & Civic",
+  "desc": "NyayaScan UP: cases, Lakhimpur court, khatauni and khasra records, judges and lawyers.",
+  "alts": [
+   "https://courtcaseslive.netlify.app/",
+   "https://nyayascanner-up-e457bd0e.netlify.app/"
+  ]
+ },
+ {
+  "name": "CRM Live",
+  "url": "https://crm1live.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "PropCall CRM with separate user and admin logins.",
+  "alts": [
+   "https://crmlivenow.vercel.app/"
+  ]
+ },
+ {
+  "name": "Cut to 70",
+  "url": "https://cut-to-70-seven.vercel.app/",
+  "cat": "Lifestyle & Fun",
+  "desc": "Workout and weight-loss tracker: daily lift plan, body-weight goal and progress.",
+  "alts": []
+ },
+ {
+  "name": "Developer Portfolio",
+  "url": "https://srijan-developer-por-z9so.bolt.host/",
+  "cat": "Brand, Portfolio & Store",
+  "desc": "Developer portfolio of projects and skills.",
+  "alts": [
+   "https://srijan-ai-portfolio-rqvc.bolt.host/",
+   "https://mothernature-seven.vercel.app/"
+  ]
+ },
+ {
+  "name": "Digital Store",
+  "url": "https://srijanworks.gumroad.com/l/sales",
+  "cat": "Brand, Portfolio & Store",
+  "desc": "Gumroad store selling Srijan's digital products.",
+  "alts": [
+   "https://payhip.com/b/RJG2b"
+  ]
+ },
+ {
+  "name": "Doctors For U",
+  "url": "https://doctorsforu.netlify.app/",
+  "cat": "Health & Local Services",
+  "desc": "MediPulse 24/7: AI symptom checker, doctor directory, teleconsult and SOS ambulance.",
+  "alts": []
+ },
+ {
+  "name": "DueDesk",
+  "url": "https://dhagadesk.vercel.app/tools/duedesk/",
+  "cat": "Business & CRM",
+  "desc": "Add an unpaid invoice to see its legal due date, interest so far and the message to send next.",
+  "alts": []
+ },
+ {
+  "name": "Ekadashi Vrat Calendar",
+  "url": "https://ekadashi-vrat-calendar-three.vercel.app/",
+  "cat": "Lifestyle & Fun",
+  "desc": "Countdown to the next Ekadashi, every vrat date to 2031 with sunrise times, and calendar alarms.",
+  "alts": []
+ },
+ {
+  "name": "Enterprise DB",
+  "url": "https://enterprisedb.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "OrgBase: organisation records behind a work-account sign-in.",
+  "alts": []
+ },
+ {
+  "name": "File Recovery Service",
+  "url": "https://recovery-file-site.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "Recovery File: helps micro and small suppliers recover delayed payments from buyers.",
+  "alts": []
+ },
+ {
+  "name": "Fit Mantra CRM",
+  "url": "https://fit-mantra-crm.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "Website for Fit Mantra Gym, Lucknow: plans, prices, free trial and WhatsApp.",
+  "alts": []
+ },
+ {
+  "name": "Fix the Potholes",
+  "url": "https://fixthepotholes.netlify.app/",
+  "cat": "Legal & Civic",
+  "desc": "StreetFix India: report potholes on a map and track municipal fixes.",
+  "alts": []
+ },
+ {
+  "name": "FreelanceHub",
+  "url": "https://freelancehub24.vercel.app/",
+  "cat": "Jobs & Careers",
+  "desc": "Marketplace for posting and finding freelance work.",
+  "alts": []
+ },
+ {
+  "name": "Global Homes",
+  "url": "https://globalhomes-nine.vercel.app/",
+  "cat": "Shopping & Marketplaces",
+  "desc": "SrijanGlobalHomes: worldwide property listings in many currencies and languages.",
+  "alts": []
+ },
+ {
+  "name": "Goal Achiever",
+  "url": "https://goal-acheiver.vercel.app/",
+  "cat": "AI & Agents",
+  "desc": "GoalPilot: an AI agent that plans, researches and completes your goals (bring your own key).",
+  "alts": [
+   "https://goals-acheiver.vercel.app/"
+  ]
+ },
+ {
+  "name": "Image to HD",
+  "url": "https://imagetohdimage.netlify.app/",
+  "cat": "Media & File Tools",
+  "desc": "HD image enhancer: AI super-resolution and detail restoration.",
+  "alts": []
+ },
+ {
+  "name": "Image to PDF",
+  "url": "https://imagetopdf-dun.vercel.app/",
+  "cat": "Media & File Tools",
+  "desc": "PDFCraft Studio: turn images into a PDF with page size and layout settings.",
+  "alts": []
+ },
+ {
+  "name": "Meds For U",
+  "url": "https://medsforu.netlify.app/",
+  "cat": "Health & Local Services",
+  "desc": "OmniMed: medicine store, doctor consults, interaction checker and pill reminders.",
+  "alts": []
+ },
+ {
+  "name": "Naukari Lab",
+  "url": "https://naukari-lab0.onrender.com/",
+  "cat": "Jobs & Careers",
+  "desc": "JobPilot AI: auto-apply to jobs with a resume tailored to each description.",
+  "alts": [
+   "https://naukari-lab0.onrender.com/resumes"
+  ]
+ },
+ {
+  "name": "NexusAI Hub",
+  "url": "https://aikbv2.vercel.app/",
+  "cat": "AI & Agents",
+  "desc": "AI news feed, tools hub, model arena, prompt lab and glossary in one place.",
+  "alts": [
+   "https://aikb-one.vercel.app/",
+   "https://chatagentskb.vercel.app/",
+   "https://multiversekb.vercel.app/",
+   "https://makeaaiappforallaiknowledgeonyo.vercel.app/",
+   "https://ainews-eta.vercel.app/"
+  ]
+ },
+ {
+  "name": "Nyaya Kosh",
+  "url": "https://nyayakoshlive.vercel.app/",
+  "cat": "Legal & Civic",
+  "desc": "Legal knowledge library: laws and acts explained simply.",
+  "alts": [
+   "https://nyaya-kosh-sigma.vercel.app/"
+  ]
+ },
+ {
+  "name": "PG Live",
+  "url": "https://pglive.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "StayBite: PG rooms and tiffin providers across 16 cities.",
+  "alts": []
+ },
+ {
+  "name": "Photo & Doc Compressor",
+  "url": "https://photosdocscompressorforu.netlify.app/",
+  "cat": "Media & File Tools",
+  "desc": "Batch-compress photos and documents right in the browser.",
+  "alts": []
+ },
+ {
+  "name": "Plat-Ops Case Monitor",
+  "url": "https://platops-case-monitor-srijancreaters-projects.vercel.app/",
+  "cat": "Work Ops",
+  "desc": "Prototype that analyses incident tickets and shows a daily case monitor.",
+  "alts": [
+   "https://platops-agents-srijancreaters-projects.vercel.app/"
+  ]
+ },
+ {
+  "name": "Price Tracker AI",
+  "url": "https://pricetracker-ai.vercel.app/",
+  "cat": "Money & Markets",
+  "desc": "Market price intelligence: India city and worldwide price radars with submissions.",
+  "alts": []
+ },
+ {
+  "name": "REA Workbench",
+  "url": "https://rea-workbench-beta.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "Workbench for real-estate agents to manage listings and clients (beta).",
+  "alts": []
+ },
+ {
+  "name": "ReKart Marketplace",
+  "url": "https://rekart-marketplace.vercel.app/",
+  "cat": "Shopping & Marketplaces",
+  "desc": "Multi-seller marketplace for products made from waste and discards, with separate Buy and Sell sides.",
+  "alts": []
+ },
+ {
+  "name": "Restaurant Booking",
+  "url": "https://resturantsnonlinebookingforu.netlify.app/",
+  "cat": "Health & Local Services",
+  "desc": "CulinaryHub: restaurants, table booking and delivery.",
+  "alts": []
+ },
+ {
+  "name": "RoutePlan AI",
+  "url": "https://routeplan-ai.vercel.app/",
+  "cat": "Travel & Weather",
+  "desc": "RoutePilot: trains, flights and buses combined into complete ranked routes.",
+  "alts": [
+   "https://airoutepilot.vercel.app/",
+   "https://jouneypilot-ai.vercel.app/",
+   "https://testroutelive.vercel.app/"
+  ]
+ },
+ {
+  "name": "Signal Booster",
+  "url": "https://signalbooster.vercel.app/",
+  "cat": "Media & File Tools",
+  "desc": "NetPulse: network signal diagnostics and telemetry.",
+  "alts": []
+ },
+ {
+  "name": "SOIP School Monitoring",
+  "url": "https://soip-monitoring.vercel.app/",
+  "cat": "Legal & Civic",
+  "desc": "School command center: camera hub, student database, incidents, transport and safety alerts.",
+  "alts": [
+   "https://soip-ai-vision.vercel.app/",
+   "https://soip-school-monitoring.vercel.app/"
+  ]
+ },
+ {
+  "name": "Srijan Connect",
+  "url": "https://srijan-connect.onrender.com/#creator",
+  "cat": "Brand, Portfolio & Store",
+  "desc": "All-in-one super app: social, video, music, messages, calls, wallet and planner.",
+  "alts": []
+ },
+ {
+  "name": "Srijan Fun",
+  "url": "https://srijanfun.vercel.app/fun/",
+  "cat": "Lifestyle & Fun",
+  "desc": "Group activities for offices, families and friends, like a Secret Santa draw.",
+  "alts": []
+ },
+ {
+  "name": "Srijan Hub",
+  "url": "https://srijanhub.vercel.app/",
+  "cat": "Brand, Portfolio & Store",
+  "desc": "Small tools for Indian work, like late-payment interest and DueDesk.",
+  "alts": [
+   "https://srijanislive.vercel.app/",
+   "https://srijanwebsite.vercel.app/"
+  ]
+ },
+ {
+  "name": "Srijan Waters",
+  "url": "https://asrservices7-hub.github.io/srijan_waters/",
+  "cat": "Travel & Weather",
+  "desc": "Srijan Waters: cruises, yachts, boats and resorts on the water.",
+  "alts": []
+ },
+ {
+  "name": "Stock Market Live",
+  "url": "https://stockmarketlivenow.vercel.app/",
+  "cat": "Money & Markets",
+  "desc": "AlgoTrader India: paper-trading desk with real market data and auto-pilot.",
+  "alts": [
+   "https://stockbullbear.vercel.app/",
+   "https://stockmarketonline.netlify.app/"
+  ]
+ },
+ {
+  "name": "To-Do List",
+  "url": "https://todolistapp24.vercel.app/",
+  "cat": "Productivity & Learning",
+  "desc": "Simple to-do list for daily tasks.",
+  "alts": []
+ },
+ {
+  "name": "UP Live Weather",
+  "url": "https://srijan-liveweatherforup.netlify.app/",
+  "cat": "Travel & Weather",
+  "desc": "Weather and calamity alerts for all 75 Uttar Pradesh districts, nearby states and global alerts.",
+  "alts": [
+   "https://srijanliveweatheruttarpradesh.netlify.app/",
+   "https://sbliveweather.netlify.app/"
+  ]
+ },
+ {
+  "name": "UPI App",
+  "url": "https://upiapp24.netlify.app/",
+  "cat": "Money & Markets",
+  "desc": "OmniUPI: UPI payments demo with UPI Lite, split expenses and PIN guide.",
+  "alts": [
+   "https://upi24foru.netlify.app/",
+   "https://upi24n.netlify.app/"
+  ]
+ },
+ {
+  "name": "UPSC Prep",
+  "url": "https://upsc-prep-lzzf.onrender.com/",
+  "cat": "Productivity & Learning",
+  "desc": "UPSC prep: daily news feed, notes, tests and live sessions.",
+  "alts": []
+ },
+ {
+  "name": "Video & Lyrics",
+  "url": "https://videonlyricsforu.netlify.app/",
+  "cat": "Media & File Tools",
+  "desc": "LyricSymphony: trending Bollywood and Hollywood songs with synced lyrics.",
+  "alts": []
+ },
+ {
+  "name": "Wallpapers",
+  "url": "https://wallpaperappforu.netlify.app/",
+  "cat": "Media & File Tools",
+  "desc": "LuminaWall: 4K and RAW wallpapers to browse and download.",
+  "alts": []
+ },
+ {
+  "name": "YouTube Automation",
+  "url": "https://youtubeautomationforu.netlify.app/",
+  "cat": "Business & CRM",
+  "desc": "TubePulse AI: video factory, review gate, scheduler and growth analytics.",
+  "alts": []
+ },
+ {
+  "name": "YouTube Transcriber",
+  "url": "https://transcribeallyoutube.vercel.app/",
+  "cat": "Media & File Tools",
+  "desc": "YouTube translator: live multilingual captions, AI dubbing and summaries.",
+  "alts": []
+ }
+]

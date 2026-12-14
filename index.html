@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Srijan app hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6fa,#0d1b2a);--card:light-dark(#fff,#13263b);--line:light-dark(#d9dfe8,#223a55);--ink:light-dark(#0d1b2a,#eef2f7);--mut:light-dark(#4a5a70,#9fb0c6);--gold:#f0c040;--goldink:light-dark(#8a6400,#f0c040);--navy:#0d1b2a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+button,input,select,textarea{font:inherit;font-size:16px}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 16px}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:#0d1b2a;color:#eef2f7;padding:36px 0 28px;border-bottom:4px solid var(--gold)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero h1{font-size:clamp(34px,6vw,52px)}
+.hero h1 b{color:var(--gold);font-weight:700}
+.hero p{color:#b7c5d8;max-width:56ch;margin:12px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:#13263b;border:1px solid #223a55;border-radius:14px;padding:14px}
+.stat strong{display:block;font:700 32px/1 "Space Grotesk",sans-serif;color:var(--gold)}
+.stat span{font-size:13px;color:#9fb0c6}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>All my apps, <b>one link</b></h1>
+      <p>Every live website and app in one place, with what each one does. Duplicates are folded into one card with older versions listed underneath. New builds get added with the gold button.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong id="sApps">–</strong><span>live apps</span></div>
+      <div class="stat"><strong id="sCats">–</strong><span>categories</span></div>
+      <div class="stat"><strong id="sAlts">–</strong><span>older versions folded</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#q{flex:1 1 240px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+.add{background:var(--gold);color:#0d1b2a;border-color:var(--gold);font-weight:600}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:thin}
+.chip{flex:none;min-height:38px;border-radius:999px;font-size:14px;padding:0 14px}
+.chip[aria-pressed=true]{background:#0d1b2a;color:var(--gold);border-color:var(--gold)}
+@media(max-width:900px){.bar{position:static}}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <input id="q" type="search" placeholder="Search apps, e.g. weather, CRM, UPI" aria-label="Search apps">
+    <button class="add" id="addBtn" type="button">+ Add app</button>
+  </div>
+  <div class="wrap"><div class="chips" id="chips" role="toolbar" aria-label="Filter by category"></div></div>
+</div>
+
+<style>
+main{padding:22px 0 60px}
+#status{color:var(--mut);margin:0 0 14px}
+.sec{margin:26px 0 0}
+.sec h2{font-size:24px;display:flex;gap:10px;align-items:baseline}
+.sec h2 small{font:500 14px Inter,sans-serif;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:19px}
+.card .host{font-size:13px;color:var(--goldink);overflow-wrap:anywhere}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.open{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:#0d1b2a;color:var(--gold);text-decoration:none;font-weight:600;border:1px solid var(--gold)}
+.ghost{min-height:44px;font-size:14px;padding:0 12px}
+details{font-size:14px;color:var(--mut)}
+details summary{cursor:pointer;min-height:32px;display:flex;align-items:center}
+details a{display:block;overflow-wrap:anywhere;padding:3px 0}
+.note{font-size:13px;color:var(--mut);margin-top:30px}
+.empty{padding:40px 0;color:var(--mut)}
+</style>
+<main class="wrap">
+  <p id="status">Loading your apps…</p>
+  <div id="list"></div>
+  <p class="note">Short descriptions were written from each app's name and link. To add or fix an app, use + Add app, then paste the result into apps.json on GitHub.</p>
+</main>
+
+<style>
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);width:min(560px,94vw);padding:22px}
+dialog::backdrop{background:rgba(5,12,20,.6)}
+dialog h2{font-size:24px;margin-bottom:12px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+dialog input,dialog select,dialog textarea{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px}
+dialog textarea{min-height:84px;resize:vertical}
+.hint{font-size:13px;color:var(--mut);margin:4px 0 0}
+.warn{font-size:14px;color:#b3261e;margin:10px 0 0}
+:root[data-theme=dark] .warn{color:#ffb4a8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .warn{color:#ffb4a8}}
+.acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}
+.danger{color:#b3261e}
+</style>
+<dialog id="dlg">
+  <form id="form" novalidate>
+    <h2 id="dlgTitle">Add app</h2>
+    <label for="fName">App name</label>
+    <input id="fName" required maxlength="80" placeholder="e.g. Price Tracker AI">
+    <label for="fUrl">Live link</label>
+    <input id="fUrl" type="url" required placeholder="https://myapp.vercel.app/">
+    <label for="fCat">Category</label>
+    <select id="fCat"></select>
+    <input id="fCatNew" class="hint" placeholder="Or type a new category" aria-label="New category" style="margin-top:8px">
+    <label for="fDesc">What it does</label>
+    <textarea id="fDesc" maxlength="300" placeholder="One or two lines"></textarea>
+    <label for="fAlts">Older or duplicate links (one per line)</label>
+    <textarea id="fAlts" placeholder="https://old-version.netlify.app/"></textarea>
+    <p class="warn" id="fWarn" hidden></p>
+    <div id="out" hidden><label for="fOut">Paste this into apps.json (inside the [ ] list, after any entry, with a comma)</label><textarea id="fOut" readonly style="min-height:150px;font:13px/1.4 ui-monospace,monospace"></textarea><div class="row" style="margin-top:10px"><button type="button" id="copyOut">Copy entry</button><a class="open" href="https://github.com/srijancreater/srijan-app-hub/edit/main/apps.json" target="_blank" rel="noopener">Open apps.json on GitHub ↗</a></div><p class="hint">Saving on GitHub redeploys this site on Vercel in about a minute.</p></div>
+    <div class="acts">
+            <button type="button" id="cancel">Cancel</button>
+      <button type="submit" class="add" id="save">Create entry</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//i.test(String(u||''))?String(u):'#';
+const host=u=>{try{const x=new URL(u);return x.host+(x.pathname.length>1?x.pathname:'')}catch(e){return String(u||'')}};
+const norm=u=>{try{const x=new URL(u);return (x.host+x.pathname).replace(/\/+$/,'').toLowerCase()}catch(e){return String(u||'').toLowerCase()}};
+const ORDER=['AI & Agents','Business & CRM','Jobs & Careers','Legal & Civic','Money & Markets','Health & Local Services','Shopping & Marketplaces','Media & File Tools','Productivity & Learning','Travel & Weather','Lifestyle & Fun','Brand, Portfolio & Store','Work Ops'];
+let apps=[],cat='All';
+function cats(){const s=new Set(apps.map(a=>a.cat||'Other'));return [...ORDER.filter(c=>s.has(c)),...[...s].filter(c=>!ORDER.includes(c)).sort()]}
+function render(){
+  const q=$('#q').value.trim().toLowerCase(),cs=cats();
+  $('#sApps').textContent=apps.length;$('#sCats').textContent=cs.length;
+  $('#sAlts').textContent=apps.reduce((n,a)=>n+(a.alts||[]).length,0);
+  $('#chips').innerHTML=['All',...cs].map(c=>`<button type="button" class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const hit=a=>(cat==='All'||a.cat===cat)&&(!q||[a.name,a.desc,a.cat,a.url,...(a.alts||[])].join(' ').toLowerCase().includes(q));
+  const html=cs.map(c=>{const list=apps.map((a,i)=>({...a,i})).filter(a=>a.cat===c&&hit(a)).sort((x,y)=>x.name.localeCompare(y.name));
+    return list.length?`<section class="sec"><h2>${esc(c)} <small>${list.length}</small></h2><div class="grid">${list.map(card).join('')}</div></section>`:''}).join('');
+  $('#list').innerHTML=html||'<p class="empty">No apps match that search.</p>';
+}
+function card(a){const alts=a.alts||[];
+  return `<article class="card"><h3>${esc(a.name)}</h3><span class="host">${esc(host(a.url))}</span><p>${esc(a.desc)}</p>
+  ${alts.length?`<details><summary>${alts.length} older version${alts.length>1?'s':''}</summary>${alts.map(u=>`<a href="${esc(safe(u))}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join('')}</details>`:''}
+  <div class="row"><a class="open" href="${esc(safe(a.url))}" target="_blank" rel="noopener">Open ↗</a>
+  <button type="button" class="ghost" data-copy="${a.i}">Copy link</button></div></article>`}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){cat=b.dataset.c;render()}});
+$('#q').addEventListener('input',render);
+$('#list').addEventListener('click',async e=>{const c=e.target.closest('[data-copy]');if(!c)return;const u=apps[+c.dataset.copy].url;
+  try{await navigator.clipboard.writeText(u);c.textContent='Copied'}catch(err){c.textContent=u}setTimeout(()=>c.textContent='Copy link',1800)});
+$('#addBtn').addEventListener('click',()=>{
+  $('#fCat').innerHTML=[...new Set([...ORDER,...cats()])].map(c=>`<option>${esc(c)}</option>`).join('');
+  for(const id of ['#fName','#fUrl','#fDesc','#fAlts','#fCatNew'])$(id).value='';
+  $('#fWarn').hidden=true;$('#out').hidden=true;$('#dlg').showModal();$('#fName').focus()});
+$('#cancel').addEventListener('click',()=>$('#dlg').close());
+const dupOf=u=>{const n=norm(u);return apps.find(a=>norm(a.url)===n||(a.alts||[]).some(x=>norm(x)===n))};
+$('#fUrl').addEventListener('input',()=>{const d=dupOf($('#fUrl').value),w=$('#fWarn');w.hidden=!d;if(d)w.textContent=`Already listed under “${d.name}”. Add it to that app's "alts" list instead.`});
+$('#form').addEventListener('submit',e=>{e.preventDefault();
+  const name=$('#fName').value.trim(),url=$('#fUrl').value.trim(),w=$('#fWarn');
+  if(!name||!/^https:\/\/\S+\.\S+/.test(url)){w.hidden=false;w.textContent='Give the app a name and a link that starts with https://';return}
+  const d=dupOf(url);if(d){w.hidden=false;w.textContent=`Already listed under “${d.name}”, so no new entry was made.`;return}
+  w.hidden=true;
+  const entry={name,url,cat:$('#fCatNew').value.trim()||$('#fCat').value,desc:$('#fDesc').value.trim(),
+    alts:$('#fAlts').value.split(/\s+/).filter(s=>/^https:\/\//.test(s)&&norm(s)!==norm(url))};
+  $('#fOut').value=JSON.stringify(entry,null,1);$('#out').hidden=false});
+$('#copyOut').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#fOut').value);$('#copyOut').textContent='Copied'}catch(e){$('#fOut').select()}});
+fetch('apps.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{apps=Array.isArray(d)?d.filter(a=>a&&a.name&&a.url):[];$('#status').textContent='';render()})
+ .catch(()=>{$('#status').textContent='Could not load apps.json.'});
+}
+</script>
+</body>
+</html>
