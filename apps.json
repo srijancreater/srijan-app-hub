@@ -79,7 +79,7 @@
   "name": "Buy & Sell",
   "url": "https://buynsell-two.vercel.app/",
   "cat": "Shopping & Marketplaces",
-  "desc": "OmniExchange: buy and sell verified electronics with Stripe payments.",
+  "desc": "OmniExchange: buy and sell verified electronics, paid with Razorpay (UPI, cards, netbanking).",
   "alts": [
    "https://buynsellforu.netlify.app/"
   ]
