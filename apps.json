@@ -443,6 +443,13 @@
   "alts": []
  },
  {
+  "name": "World Forecast",
+  "url": "https://world-forecast-six.vercel.app/",
+  "cat": "AI & Agents",
+  "desc": "AI probability forecasts (daily to yearly), logged before the event and scored afterwards, misses included.",
+  "alts": []
+ },
+ {
   "name": "YouTube Automation",
   "url": "https://youtubeautomationforu.netlify.app/",
   "cat": "Business & CRM",
