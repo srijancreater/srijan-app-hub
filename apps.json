@@ -216,10 +216,24 @@
   "alts": []
  },
  {
+  "name": "Lucknow Power Map",
+  "url": "https://luckowjanta.vercel.app/",
+  "cat": "Legal & Civic",
+  "desc": "Who runs the city today: source-linked directory of serving officials (legislature, administration, police, courts, media) in Lucknow, Lakhimpur Kheri, Sitapur and Shahjahanpur, with official contacts.",
+  "alts": []
+ },
+ {
   "name": "Meds For U",
   "url": "https://medsforu.netlify.app/",
   "cat": "Health & Local Services",
   "desc": "OmniMed: medicine store, doctor consults, interaction checker and pill reminders.",
+  "alts": []
+ },
+ {
+  "name": "Naksha CRM",
+  "url": "https://naksha-crm-two.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "Real-estate sales CRM: lead capture and routing, pipeline, site-visit planning, unit holds and bookings on a tower grid, and discount approvals.",
   "alts": []
  },
  {
