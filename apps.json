@@ -22,11 +22,11 @@
  },
  {
   "name": "AI Agents Universe",
-  "url": "https://aiagents.srijancurrentjob.workers.dev/",
+  "url": "https://aiagentsuniverse.onrender.com/",
   "cat": "AI & Agents",
-  "desc": "AI swarm command center: give it a goal and it assigns agents, task trees and factories to build it.",
+  "desc": "AI swarm command center: give it a goal and it assigns agents, task trees and factories to build it. First open can take up to a minute while Render wakes it.",
   "alts": [
-   "https://aiagentsuniverse.onrender.com/",
+   "https://aiagents.srijancurrentjob.workers.dev/",
    "https://ai-agent24.vercel.app/",
    "https://ai-agents-universe.vercel.app/"
   ]
