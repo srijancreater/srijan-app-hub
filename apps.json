@@ -39,13 +39,6 @@
   "alts": []
  },
  {
-  "name": "App Store",
-  "url": "https://playstores-seven.vercel.app/",
-  "cat": "Shopping & Marketplaces",
-  "desc": "Deploy, discover and share web apps in one store.",
-  "alts": []
- },
- {
   "name": "ASR Sample Business Site",
   "url": "https://asr-sample-business-site.vercel.app/",
   "cat": "Brand, Portfolio & Store",
@@ -440,6 +433,13 @@
    "https://srijanislive.vercel.app/",
    "https://srijanwebsite.vercel.app/"
   ]
+ },
+ {
+  "name": "Srijan Play (App Store)",
+  "url": "https://playstores-seven.vercel.app/",
+  "cat": "Shopping & Marketplaces",
+  "desc": "Play Store-style web app store & deploy hub with all Srijan apps, live previews, QR/embed sharing, ratings and auto-sync.",
+  "alts": []
  },
  {
   "name": "Srijan Waters",
