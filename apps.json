@@ -46,6 +46,13 @@
   "alts": []
  },
  {
+  "name": "ASR Sample Business Site",
+  "url": "https://asr-sample-business-site.vercel.app/",
+  "cat": "Brand, Portfolio & Store",
+  "desc": "Sample one-page local business website by ASR Services, Lucknow: services, fees, timings, map and WhatsApp enquiries.",
+  "alts": []
+ },
+ {
   "name": "Aurelia Air",
   "url": "https://asrservices7-hub.github.io/srijan_air/",
   "cat": "Travel & Weather",
@@ -62,10 +69,24 @@
   "alts": []
  },
  {
+  "name": "Bajpai Family Tree",
+  "url": "https://bajpai-family-tree.vercel.app/",
+  "cat": "Lifestyle & Fun",
+  "desc": "Interactive five-generation digital Vanshavali (family tree) preserving the lineage of RudaRam Bajpai across the Rauti Ram and Ramashree branches.",
+  "alts": []
+ },
+ {
   "name": "Bharmaji Universe",
   "url": "https://bharmajiuniverse.vercel.app/",
   "cat": "Lifestyle & Fun",
   "desc": "Cosmic Atlas: a knowledge base and \"GPS\" of planets and the multiverse.",
+  "alts": []
+ },
+ {
+  "name": "BidLedger (Tender Copilot)",
+  "url": "https://tender-copilot-eosin.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "AI tender and RFP war-room copilot for Indian infrastructure, PSU, GeM and enterprise bid teams (demo with sample data).",
   "alts": []
  },
  {
@@ -83,6 +104,13 @@
   "alts": [
    "https://buynsellforu.netlify.app/"
   ]
+ },
+ {
+  "name": "Chatterdesk (WhatsApp AI Agent)",
+  "url": "https://whatsapp-ai-agent-five-tan.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "WhatsApp AI revenue agent desk with simulated conversations, leads pipeline, broadcasts, playbook guardrails and pilot pricing.",
+  "alts": []
  },
  {
   "name": "Court Cases Live",
@@ -216,10 +244,24 @@
   "alts": []
  },
  {
+  "name": "Ledgermint (Invoice Copilot)",
+  "url": "https://invoice-copilot-one.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "AI invoice and accounts payable copilot for Indian B2B finance teams: GST verification, 3-way PO matching, smart extraction and cashflow forecasting.",
+  "alts": []
+ },
+ {
   "name": "Lucknow Power Map",
   "url": "https://luckowjanta.vercel.app/",
   "cat": "Legal & Civic",
   "desc": "Who runs the city today: source-linked directory of serving officials (legislature, administration, police, courts, media) in Lucknow, Lakhimpur Kheri, Sitapur and Shahjahanpur, with official contacts.",
+  "alts": []
+ },
+ {
+  "name": "Mediqo (Clinic Assistant)",
+  "url": "https://clinic-assistant-dun.vercel.app/",
+  "cat": "Health & Local Services",
+  "desc": "Multi-location clinic front-desk assistant for live patient queues, intake routing, doctor scheduling, WhatsApp/SMS reminders and ROI analytics.",
   "alts": []
  },
  {
@@ -240,9 +282,10 @@
   "name": "Naukari Lab",
   "url": "https://naukari-lab0.onrender.com/",
   "cat": "Jobs & Careers",
-  "desc": "JobPilot AI: auto-apply to jobs with a resume tailored to each description.",
+  "desc": "JobPilot AI: auto-apply to jobs with a resume tailored to each description. Also live on Vercel (multiple URLs).",
   "alts": [
-   "https://naukari-lab0.onrender.com/resumes"
+   "https://naukari-lab0.onrender.com/resumes",
+   "https://jobpilot-ai-indol.vercel.app/"
   ]
  },
  {
@@ -279,6 +322,13 @@
   "url": "https://photosdocscompressorforu.netlify.app/",
   "cat": "Media & File Tools",
   "desc": "Batch-compress photos and documents right in the browser.",
+  "alts": []
+ },
+ {
+  "name": "Pitchloom (Proposal Copilot)",
+  "url": "https://proposal-copilot-eta.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "AI revenue proposal and deal desk for IT service companies: discovery calls to scoped proposals, case studies, tiered pricing and pipeline analytics.",
   "alts": []
  },
  {
@@ -330,10 +380,24 @@
   ]
  },
  {
+  "name": "Signal & Sky",
+  "url": "https://signal-and-sky.vercel.app/",
+  "cat": "AI & Agents",
+  "desc": "Daily AI, digital product, real-time astronomy, Vedic Panchang, space weather and openly audited probability forecast (refreshed every 4h).",
+  "alts": []
+ },
+ {
   "name": "Signal Booster",
   "url": "https://signalbooster.vercel.app/",
   "cat": "Media & File Tools",
   "desc": "NetPulse: network signal diagnostics and telemetry.",
+  "alts": []
+ },
+ {
+  "name": "Sitepulse (Construction Assistant)",
+  "url": "https://construction-assistant-rho.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "AI construction field assistant and project controls demo: WhatsApp daily site reports, snag tracking, BOQ material burn and earned value views.",
   "alts": []
  },
  {
@@ -344,15 +408,6 @@
   "alts": [
    "https://soip-ai-vision.vercel.app/",
    "https://soip-school-monitoring.vercel.app/"
-  ]
- },
- {
-  "name": "SrijanApps24 (this hub)",
-  "url": "https://srijanapps24.vercel.app/",
-  "cat": "Brand, Portfolio & Store",
-  "desc": "This page: one link for every live app and website, with older versions folded under each card.",
-  "alts": [
-   "https://srijan-app-hub.vercel.app/"
   ]
  },
  {
@@ -367,6 +422,13 @@
   "url": "https://srijanfun.vercel.app/fun/",
   "cat": "Lifestyle & Fun",
   "desc": "Group activities for offices, families and friends, like a Secret Santa draw.",
+  "alts": []
+ },
+ {
+  "name": "Srijan Growth Hub",
+  "url": "https://srmcem-growth-hub.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "WhatsApp AI & Meta Ads rate card (India Dec 2026) with estimator plus 111 verified Lucknow leads within 0–10 km of Tiwariganj / SRMCEM.",
   "alts": []
  },
  {
@@ -387,6 +449,15 @@
   "alts": []
  },
  {
+  "name": "SrijanApps24 (this hub)",
+  "url": "https://srijanapps24.vercel.app/",
+  "cat": "Brand, Portfolio & Store",
+  "desc": "This page: one link for every live app and website, with older versions folded under each card.",
+  "alts": [
+   "https://srijan-app-hub.vercel.app/"
+  ]
+ },
+ {
   "name": "Stock Market Live",
   "url": "https://stockmarketlivenow.vercel.app/",
   "cat": "Money & Markets",
@@ -395,6 +466,13 @@
    "https://stockbullbear.vercel.app/",
    "https://stockmarketonline.netlify.app/"
   ]
+ },
+ {
+  "name": "StrataOps B2B AI Suite",
+  "url": "https://strataops-b2b-ai-suite.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "Unified suite of seven interactive B2B AI products: WhatsApp AI agent, invoice, clinic, tender, supplier onboarding, proposal and construction assistants.",
+  "alts": []
  },
  {
   "name": "To-Do List",
@@ -428,6 +506,20 @@
   "url": "https://upsc-prep-lzzf.onrender.com/",
   "cat": "Productivity & Learning",
   "desc": "UPSC prep: daily news feed, notes, tests and live sessions.",
+  "alts": []
+ },
+ {
+  "name": "Utsav ’27",
+  "url": "https://utsav-2027-two.vercel.app/",
+  "cat": "Shopping & Marketplaces",
+  "desc": "Age-segmented digital New Year 2027 packs with greeting cards, WhatsApp/Telegram stickers, custom emojis, card studio and UPI checkout.",
+  "alts": []
+ },
+ {
+  "name": "Vendorsure (Supplier Onboarding)",
+  "url": "https://supplier-onboarding-sable.vercel.app/",
+  "cat": "Business & CRM",
+  "desc": "Enterprise supplier onboarding and risk platform with PAN/GSTIN/MSME KYC checks, compliance scoring, expiring document alerts and spend analytics.",
   "alts": []
  },
  {
