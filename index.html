@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Srijan app hub</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0d1b2a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -23,8 +26,15 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <body>
 
 <style>
-.hero{background:#0d1b2a;color:#eef2f7;padding:36px 0 28px;border-bottom:4px solid var(--gold)}
+.hero{background:#0d1b2a;color:#eef2f7;padding:32px 0 28px;border-bottom:4px solid var(--gold)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;margin:0 0 18px;border-radius:14px}
+.brand img{width:46px;height:46px;display:block;flex:none;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.35),0 0 0 1px rgba(240,192,64,.16);transition:transform .18s ease}
+.brand:hover img{transform:scale(1.04)}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-text strong{font:700 20px/1 "Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;color:#eef2f7}
+.brand-text strong b{color:var(--gold);font-weight:700}
+.brand-text span{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#9fb0c6;margin-top:4px}
 .hero h1{font-size:clamp(34px,6vw,52px)}
 .hero h1 b{color:var(--gold);font-weight:700}
 .hero p{color:#b7c5d8;max-width:56ch;margin:12px 0 0}
@@ -37,6 +47,10 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <header class="hero">
   <div class="wrap">
     <div>
+      <a class="brand" href="./" aria-label="Srijan App Hub home">
+        <img src="logo.svg" alt="Srijan App Hub logo" width="46" height="46">
+        <span class="brand-text"><strong>Srijan<b>.</b></strong><span>App Hub</span></span>
+      </a>
       <h1>All my apps, <b>one link</b></h1>
       <p>Every live website and app in one place, with what each one does. Duplicates are folded into one card with older versions listed underneath. New builds get added with the gold button.</p>
     </div>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="28%" cy="18%" r="92%">
+      <stop offset="0%" stop-color="#1f4060"/>
+      <stop offset="52%" stop-color="#0d1b2a"/>
+      <stop offset="100%" stop-color="#071019"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe799"/>
+      <stop offset="48%" stop-color="#f0c040"/>
+      <stop offset="100%" stop-color="#9a6f08"/>
+    </linearGradient>
+    <linearGradient id="whiteArc" x1="16" y1="14" x2="40" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#eef2f7"/>
+      <stop offset="100%" stop-color="#c3d3e5"/>
+    </linearGradient>
+    <linearGradient id="goldArc" x1="20" y1="27" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe694"/>
+      <stop offset="52%" stop-color="#f0c040"/>
+      <stop offset="100%" stop-color="#cf9210"/>
+    </linearGradient>
+    <radialGradient id="sparkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0c040" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#f0c040" stop-opacity="0"/>
+    </radialGradient>
+    <!-- True negative-space mask so the background gradient flows seamlessly through the gap -->
+    <mask id="upperGap">
+      <rect x="0" y="0" width="64" height="64" fill="#fff"/>
+      <path d="M27.6 30.2L36.2 31.15C42.2 31.8 46.5 33.45 46.5 38" stroke="#000" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+
+  <!-- Rounded squircle badge -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="url(#rim)" stroke-width="1.5"/>
+
+  <!-- Subtle radial aura behind the creation spark -->
+  <circle cx="46.5" cy="17" r="14" fill="url(#sparkGlow)"/>
+
+  <!-- Upper loop of S (crisp white, cleanly masked around the gold link) -->
+  <path d="M39.5 18.5H27C21.5 18.5 17.5 21.85 17.5 26C17.5 29.8 20.8 31.65 26.2 32.15" stroke="url(#whiteArc)" stroke-width="7.4" stroke-linecap="round" stroke-linejoin="round" mask="url(#upperGap)"/>
+
+  <!-- Lower loop of S (signature gold) -->
+  <path d="M24.5 45.5H37C42.5 45.5 46.5 42.15 46.5 38C46.5 33.45 42.2 31.8 36.2 31.15L27.6 30.2" stroke="url(#goldArc)" stroke-width="7.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 4-point creation star (Srijan) -->
+  <path d="M46.5 11.5L47.85 15.15L51.5 16.5L47.85 17.85L46.5 21.5L45.15 17.85L41.5 16.5L45.15 15.15Z" fill="#ffe58a"/>
+</svg>
